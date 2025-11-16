@@ -1,0 +1,32 @@
+body{
+    font-family: Verdana;
+    background-color: rgb(255, 140, 140);
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: rgb(122, 60, 60);
+    text-align: center;
+    padding: 20px;
+    font-size: 45px;
+}
+button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgb(192, 46, 46);
+    color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Verdana;
+    color: rgb(85, 4, 4);
+    font-size: 25px;
+}
+h2{
+    color: rgb(236, 59, 59);
+    text-align: center;
+    padding: 20px;
+    font-size: 45px;
+}
